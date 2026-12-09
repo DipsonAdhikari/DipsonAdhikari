@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dipson Adhikari</h1>
 <h3 align="center">A Computer Hardware and Software Enthusiast</h3>
 
-- 🔭 I’m currently working on 
+- 🔭 I’m currently working on SplitEase: a web app to split bills and settle debts between friends, built with React and Node.js
 
 - 🌐💻📡 I am intrested in Computer Networking and i have strong knowledge of Computer Networks.
   
