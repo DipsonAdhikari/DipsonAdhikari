@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dipson Adhikari</h1>
 <h3 align="center">A Computer Hardware and Software Enthusiast</h3>
 
-- 🔭 I’m currently working on SWIFTO - A Quick Commerce Platform
+- 🔭 I’m currently working on 
 
 - 🌐💻📡 I am intrested in Computer Networking and i have strong knowledge of Computer Networks.
   
@@ -11,9 +11,9 @@
 
 - 💬 Ask me about **Computers and Tech**
 
-- 📫 How to reach me **https://www.facebook.com/Dipson.Adhikari.15/**
+- 📫 How to reach me **dipson.adk24@gmail.com**
 
-- ⚡ Fun fact **Every one in this universe is made up of stardust**
+- ⚡ Fun fact **"It works on my machine" was so common that it inspired Docker's whole pitch: ship the machine along with the code.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
