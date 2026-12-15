@@ -9,7 +9,7 @@
 - 📫 Reach me at **[dipson.adk24@gmail.com](mailto:dipson.adk24@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/dipsonadhikari/)**.
 - ⚡ Fun fact: **"It works on my machine" was so common that it inspired Docker's whole pitch: ship the machine along with the code.**
 
-<h3 align="left">Languages and tools:</h3>
+<h3 align="left">Languages and tools i know:</h3>
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"/>
